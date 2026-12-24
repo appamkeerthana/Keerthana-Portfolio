@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keerthana Appam | Portfolio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='styles.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="#home" class="logo">K<span>.</span></a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-container">
+
+            <div class="hero-content">
+
+                <p class="hero-greeting">HELLO, I'M</p>
+
+                <h1>Keerthana <span>Appam</span></h1>
+
+                <h2>B.Tech CSE Student | AI & ML Enthusiast</h2>
+
+                <p class="hero-description">
+                    A passionate Computer Science student interested in
+                    Python development, Artificial Intelligence,
+                    Machine Learning and Web Development.
+                    I enjoy learning new technologies and building
+                    practical projects to improve my technical skills.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://www.linkedin.com/in/appam-keerthana-70714637b/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a href="https://github.com/appamkeerthana"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="mailto:appamkeerthana@gmail.com"
+                       aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <div class="image-decoration"></div>
+
+                <img src="{{ url_for('static', filename='profile.jpeg') }}"
+                     alt="Keerthana Appam">
+
+            </div>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>Python Developer</span>
+            <span>AI & ML Learner</span>
+            <span>Web Development</span>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+
+        <div class="section-heading">
+            <p class="section-subtitle">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-text">
+
+                <h3>Passionate About Technology & Innovation</h3>
+
+                <p>
+                    I am a second-year B.Tech Computer Science and
+                    Engineering student specializing in Artificial
+                    Intelligence and Machine Learning at Parul University.
+                </p>
+
+                <p>
+                    I have a strong interest in Python programming,
+                    web development, artificial intelligence and
+                    machine learning. I continuously work on improving
+                    my programming and problem-solving abilities
+                    through practical projects.
+                </p>
+
+                <p>
+                    I have completed multiple internships, technical
+                    courses and certifications that have helped me
+                    gain exposure to different technologies.
+                </p>
+
+                <p>
+                    My goal is to become a skilled software developer
+                    by continuously learning, experimenting and
+                    building meaningful projects.
+                </p>
+
+            </div>
+
+
+            <div class="about-details">
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <div>
+                        <h4>Education</h4>
+                        <p>B.Tech CSE (AI & ML)</p>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-code"></i>
+                    <div>
+                        <h4>Primary Language</h4>
+                        <p>Python</p>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <div>
+                        <h4>Interests</h4>
+                        <p>AI, ML & Web Development</p>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <div>
+                        <h4>First-Year CGPA</h4>
+                        <p>8.27</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section alternate-section" id="skills">
+
+        <div class="section-heading">
+            <p class="section-subtitle">WHAT I KNOW</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+                <p>Programming & Problem Solving</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-java"></i>
+                <h3>Java</h3>
+                <p>Object-Oriented Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+                <p>Web Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+                <p>Responsive Web Design</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-js"></i>
+                <h3>C</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-c"></i>
+                <h3>C++</h3>
+                <p>Programming</p>
+            </div>
+
+
+            <div class="skill-card">
+                <i class="fa-brands fa-github"></i>
+                <h3>Git & GitHub</h3>
+                <p>Version Control</p>
+            </div>
+
+            
+
+            <div class="skill-card">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>Data Base Management</h3>
+                <p>SQL </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section" id="projects">
+
+        <div class="section-heading">
+            <p class="section-subtitle">MY WORK</p>
+            <h2>Featured <span>Projects</span></h2>
+
+            <p class="section-description">
+                A selection of projects that demonstrate my
+                programming and development skills.
+            </p>
+        </div>
+
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-dice"></i>
+                </div>
+
+                <h3>Number Guessing Game</h3>
+
+                <p>
+                    A Python-based number guessing game with
+                    different difficulty levels that allows
+                    users to improve their guessing skills.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Logic Building</span>
+                </div>
+
+                <a href="https://github.com/appamkeerthana/Number-Guessing-Game"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-wallet"></i>
+                </div>
+
+                <h3>Personal Expense Tracker</h3>
+
+                <p>
+                    A Python application that helps users add,
+                    view, search, edit, delete and calculate
+                    their personal expenses.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Data Management</span>
+                </div>
+
+                <a href="https://github.com/appamkeerthana/Personal-Expense-Tracker"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <h3>Page Pulse</h3>
+
+                <p>
+                    A website auditing tool that analyzes web pages
+                    and generates reports containing HTTP status,
+                    response time and page title information.
+                </p>
+
+                <div class="project-tags">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>Express</span>
+                </div>
+
+                <a href="https://github.com/appamkeerthana/page-pulse"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-file-circle-check"></i>
+                </div>
+
+                <h3>ResumeRank</h3>
+
+                <p>
+                    An AI-powered resume screening system designed
+                    to evaluate resumes, provide ATS scores and
+                    manage resume history and applications.
+                </p>
+
+                <div class="project-tags">
+                    <span>Next.js</span>
+                    <span>React</span>
+                    <span>TypeScript</span>
+                </div>
+
+                <a href="https://github.com/appamkeerthana/resumerank"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <h3>Leave Ledger</h3>
+
+                <p>
+                    An employee leave management system developed
+                    to organize and manage employee leave-related
+                    information.
+                </p>
+
+                <div class="project-tags">
+                    <span>Next.js</span>
+                    <span>React</span>
+                    <span>Web Development</span>
+                </div>
+
+                <a href="https://github.com/appamkeerthana/leave-ledger"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+
+                <h3>Figma-Inspired Landing Page</h3>
+
+                <p>
+                    A responsive landing page inspired by a Figma
+                    design, focusing on reusable components,
+                    clean layouts and responsive design.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Responsive Design</span>
+                </div>
+
+                <a href="https://github.com/appamkeerthana/figma-assignment"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="github-button-container">
+
+            <a href="https://github.com/appamkeerthana"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary">
+
+                <i class="fa-brands fa-github"></i>
+                Explore My GitHub
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE SECTION -->
+    <section class="section alternate-section" id="experience">
+
+        <div class="section-heading">
+            <p class="section-subtitle">MY PROFESSIONAL JOURNEY</p>
+            <h2>Internships & <span>Experience</span></h2>
+        </div>
+
+
+        <div class="experience-container">
+
+            <div class="experience-card">
+
+                <div class="experience-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <div class="experience-content">
+
+                    <span class="experience-label">INTERNSHIP</span>
+
+                    <h3>Web Development Intern</h3>
+
+                    <h4>SYNTECXHUB</h4>
+
+                    <p>
+                        Successfully completed a Web Development
+                        Internship and gained hands-on exposure
+                        to web technologies and practical
+                        development tasks.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <div class="experience-icon">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+
+                <div class="experience-content">
+
+                    <span class="experience-label">VIRTUAL INTERNSHIP</span>
+
+                    <h3>Basic Web Development</h3>
+
+                    <h4>QSkill & SR India</h4>
+
+                    <p>
+                        Successfully completed a Basic Web
+                        Development Virtual Internship and
+                        gained foundational knowledge of
+                        web development technologies.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <div class="experience-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <div class="experience-content">
+
+                    <span class="experience-label">STUDENT PROGRAM</span>
+
+                    <h3>Internshala Student Partner</h3>
+
+                    <h4>ISP Program</h4>
+
+                    <p>
+                        Earned a Direct Entry Certificate after
+                        helping 15 students apply to the program.
+                        Developed leadership, communication,
+                        networking and marketing skills.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <div class="experience-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+
+                <div class="experience-content">
+
+                    <span class="experience-label">VALUE-ADDED COURSE</span>
+
+                    <h3>Prompt Engineering for Generative AI</h3>
+
+                    <h4>Parul University</h4>
+
+                    <p>
+                        Completed a value-added course focused
+                        on Prompt Engineering and its applications
+                        in Generative Artificial Intelligence.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section class="section" id="certifications">
+
+        <div class="section-heading">
+            <p class="section-subtitle">CONTINUOUS LEARNING</p>
+            <h2>Certifications & <span>Achievements</span></h2>
+
+            <p class="section-description">
+                Professional learning, technical certifications
+                and participation achievements.
+            </p>
+        </div>
+
+
+        <div class="certifications-grid">
+
+            <div class="certification-card">
+
+                <div class="certificate-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+                <div>
+                    <h3>Oracle Certified Foundations Associate</h3>
+                    <p>Agentic AI</p>
+                    <span>Oracle University</span>
+                </div>
+
+            </div>
+
+
+            <div class="certification-card">
+
+                <div class="certificate-icon">
+                    <i class="fa-brands fa-redhat"></i>
+                </div>
+
+                <div>
+                    <h3>Red Hat System Administration I</h3>
+                    <p>RH124 - RHA | Version 10</p>
+                    <span>Red Hat</span>
+                </div>
+
+            </div>
+
+
+            <div class="certification-card">
+
+                <div class="certificate-icon">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+
+                <div>
+                    <h3>Machine Learning with Python</h3>
+                    <p>Machine Learning Course</p>
+                    <span>IBM SkillsBuild</span>
+                </div>
+
+            </div>
+
+
+            <div class="certification-card">
+
+                <div class="certificate-icon">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+
+                <div>
+                    <h3>Career Edge - Young Professional</h3>
+                    <p>Professional Development Program</p>
+                    <span>TCS iON</span>
+                </div>
+
+            </div>
+
+
+            <div class="certification-card">
+
+                <div class="certificate-icon">
+                    <i class="fa-brands fa-python"></i>
+                </div>
+
+                <div>
+                    <h3>Python Certification</h3>
+                    <p>Python Programming</p>
+                    <span>freeCodeCamp</span>
+                </div>
+
+            </div>
+
+
+            <div class="certification-card">
+
+                <div class="certificate-icon">
+                    <i class="fa-solid fa-desktop"></i>
+                </div>
+
+                <div>
+                    <h3>Responsive Web Design</h3>
+                    <p>Responsive Web Development</p>
+                    <span>freeCodeCamp</span>
+                </div>
+
+            </div>
+
+
+            <div class="certification-card">
+
+                <div class="certificate-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+
+                <div>
+                    <h3>Prompt Engineering for Generative AI</h3>
+                    <p>Value-Added Course</p>
+                    <span>Parul University</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ACHIEVEMENTS -->
+        <div class="achievement-heading">
+            <h3>Achievements & Participation</h3>
+        </div>
+
+
+        <div class="achievements-grid">
+
+            <div class="achievement-card">
+
+                <i class="fa-solid fa-trophy"></i>
+
+                <div>
+                    <h4>BrainOff 2026</h4>
+
+                    <p>
+                        Participated in India's Biggest AI Quiz,
+                        organized by Campus Unite through Unstop.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="achievement-card">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <div>
+                    <h4>Adobe University Hackathon</h4>
+
+                    <p>
+                        Participated in the Adobe University
+                        Hackathon organized through Unstop.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="achievement-card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <div>
+                    <h4>Internshala Student Partner</h4>
+
+                    <p>
+                        Received a Direct Entry Certificate
+                        after helping 15 students apply to the program.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section class="section alternate-section" id="education">
+
+        <div class="section-heading">
+            <p class="section-subtitle">MY ACADEMIC BACKGROUND</p>
+            <h2>My <span>Education</span></h2>
+        </div>
+
+
+        <div class="education-container">
+
+            <div class="education-card">
+
+                <div class="education-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div class="education-content">
+
+                    <span class="education-year">2025 - 2029</span>
+
+                    <h3>Bachelor of Technology</h3>
+
+                    <h4>Computer Science and Engineering (AI & ML)</h4>
+
+                    <p>
+                        Parul Institute of Engineering and Technology,
+                        Parul University
+                    </p>
+
+                    <span class="education-score">
+                        First-Year CGPA: 8.27
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="education-card">
+
+                <div class="education-icon">
+                    <i class="fa-solid fa-school"></i>
+                </div>
+
+                <div class="education-content">
+
+                    <span class="education-year">2023 - 2025</span>
+
+                    <h3>Intermediate</h3>
+
+                    <h4>MPC</h4>
+
+                    <p>Sri Chaitanya Junior College</p>
+
+                    <span class="education-score">
+                        954 / 1000 (95.4%)
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="education-card">
+
+                <div class="education-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <div class="education-content">
+
+                    <span class="education-year">Completed 2023</span>
+
+                    <h3>Secondary School Certificate</h3>
+
+                    <h4>SSC - State Board</h4>
+
+                    <p>Triveni Talent School</p>
+
+                    <span class="education-score">
+                        9.7 CGPA
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">LET'S CONNECT</p>
+
+            <h2>Get In <span>Touch</span></h2>
+
+            <p class="section-description">
+                Interested in connecting, collaborating or discussing
+                opportunities? Feel free to reach out!
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <a href="mailto:appamkeerthana@gmail.com"
+               class="contact-card">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <h3>Email</h3>
+
+                <p>appamkeerthana@gmail.com</p>
+
+            </a>
+
+
+            <a href="https://www.linkedin.com/in/appam-keerthana-70714637b/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-card">
+
+                <i class="fa-brands fa-linkedin"></i>
+
+                <h3>LinkedIn</h3>
+
+                <p>Connect with me</p>
+
+            </a>
+
+
+            <a href="https://github.com/appamkeerthana"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-card">
+
+                <i class="fa-brands fa-github"></i>
+
+                <h3>GitHub</h3>
+
+                <p>Explore my repositories</p>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="footer-logo">K<span>.</span></a>
+
+        <p>
+            Designed & Developed by
+            <span>Keerthana Appam</span>
+        </p>
+
+        <p class="copyright">
+            © 2026 Keerthana Appam. All Rights Reserved.
+        </p>
+
+        <div class="footer-socials">
+
+            <a href="https://www.linkedin.com/in/appam-keerthana-70714637b/"
+               target="_blank"
+               rel="noopener noreferrer">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="https://github.com/appamkeerthana"
+               target="_blank"
+               rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="mailto:appamkeerthana@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
